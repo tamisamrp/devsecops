@@ -14,3 +14,4 @@ D4 Lanjut Jenjang Teknik Informatika, Politeknik Elektronika Negeri Surabaya
 | 6 (Studi Kasus) | Skenario Centralized Logging pada Aplikasi Portal PMB | [Baca](pertemuan-06-pmb/README.md) | [PDF](pertemuan-06-pmb/laporan.pdf) |
 | 7 | Monitoring Resource dengan Prometheus, cAdvisor, Node Exporter, dan Grafana | [Baca](pertemuan-07/README.md) | [PDF](pertemuan-07/laporan.pdf) |
 | 8 | Docker Security: Hardening, Secrets, Trivy, dan Private Registry | [Baca](pertemuan-08/README.md) | [PDF](pertemuan-08/laporan.pdf) |
+| 9 | Identity and Access Management: Keycloak, OIDC, PKCE, dan RBAC | [Baca](pertemuan-09/README.md) | [PDF](pertemuan-09/laporan.pdf) |
